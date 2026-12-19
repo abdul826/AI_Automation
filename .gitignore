@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Firebase Admin credentials
+serviceAccountKey.json
+**/serviceAccountKey.json
+*service-account*.json
+*serviceAccount*.json
+
+# Private keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Build output
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+
+# Firebase FO file
+firebase-command-for-FO
